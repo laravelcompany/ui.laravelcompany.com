@@ -3,7 +3,7 @@ import type { FC } from "react";
 
 const TestimonialTabs: FC = function () {
   return (
-    <Tabs.Group
+    <Tabs
       style="pills"
       theme={{
         base: "gap-16 py-8 px-4 mx-auto max-w-screen-xl lg:grid lg:grid-cols-[300px_1fr] lg:py-16 lg:px-6",
@@ -156,7 +156,7 @@ const TestimonialTabs: FC = function () {
           team, a lot of whom we found and recruited through Laravel Company UI.
         </p>
       </Tabs.Item>
-    </Tabs.Group>
+    </Tabs>
   );
 };
 

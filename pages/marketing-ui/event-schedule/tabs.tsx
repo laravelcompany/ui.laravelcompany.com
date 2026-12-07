@@ -11,7 +11,7 @@ const EventScheduleTabs: FC = function () {
           </h2>
         </div>
         <div className="flex justify-center mt-8 lg:mt-12">
-          <Tabs.Group
+          <Tabs
             style="pills"
             theme={{
               tablist: {
@@ -1573,7 +1573,7 @@ const EventScheduleTabs: FC = function () {
                 </div>
               </Timeline>
             </Tabs.Item>
-          </Tabs.Group>
+          </Tabs>
         </div>
         <div className="mt-8 text-center">
           <a

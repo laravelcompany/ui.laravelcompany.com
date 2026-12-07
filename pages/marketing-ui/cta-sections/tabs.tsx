@@ -6,7 +6,7 @@ const CTASectionWithTabsAndMobileApp: FC = function () {
     <section className="bg-white antialiased dark:bg-gray-900">
       <div className="mx-auto max-w-screen-xl px-4 py-8 sm:py-16 lg:py-24">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:gap-16">
-          <Tabs.Group
+          <Tabs
             style="pills"
             theme={{
               tablist: {
@@ -267,7 +267,7 @@ const CTASectionWithTabsAndMobileApp: FC = function () {
                 </div>
               </div>
             </Tabs.Item>
-          </Tabs.Group>
+          </Tabs>
           <div className="hidden lg:block">
             <div className="relative mx-auto h-[600px] w-[300px] rounded-[2.5rem] border-[14px] border-gray-800 shadow-xl dark:border-gray-800 dark:bg-gray-800">
               <div className="absolute left-1/2 top-0 h-[18px] w-[148px] -translate-x-1/2 rounded-b-[1rem] bg-gray-800"></div>
