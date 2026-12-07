@@ -36,9 +36,9 @@ const EventScheduleSpeakersSponsors: FC = function () {
             </h3>
             <Timeline className="border-0">
               <Timeline.Item className="md:flex mb-0">
-                <Timeline.Time className="flex-[0_0_7rem] pr-3 py-1 dark:text-gray-400 text-sm text-gray-500">
+                <Timeline.Content className="contents mt-0 sm:pr-0"><Timeline.Time className="flex-[0_0_7rem] pr-3 py-1 dark:text-gray-400 text-sm text-gray-500">
                   07:00 - 08:00
-                </Timeline.Time>
+                </Timeline.Time></Timeline.Content>
                 <Timeline.Content className="md:border-l border-gray-300 dark:border-gray-600 md:pl-3 pb-6">
                   <Timeline.Title>Opening remarks</Timeline.Title>
                   <Timeline.Body className="space-y-3">
@@ -65,9 +65,9 @@ const EventScheduleSpeakersSponsors: FC = function () {
                 </Timeline.Content>
               </Timeline.Item>
               <Timeline.Item className="md:flex mb-0">
-                <Timeline.Time className="flex-[0_0_7rem] pr-3 py-1 dark:text-gray-400 text-sm text-gray-500">
+                <Timeline.Content className="contents mt-0 sm:pr-0"><Timeline.Time className="flex-[0_0_7rem] pr-3 py-1 dark:text-gray-400 text-sm text-gray-500">
                   08:00 - 09:00
-                </Timeline.Time>
+                </Timeline.Time></Timeline.Content>
                 <Timeline.Content className="md:border-l border-gray-300 dark:border-gray-600 md:pl-3 pb-6">
                   <Timeline.Title>
                     Bergside LLC: Controlling the video traffic flows
@@ -96,9 +96,9 @@ const EventScheduleSpeakersSponsors: FC = function () {
                 </Timeline.Content>
               </Timeline.Item>
               <Timeline.Item className="md:flex mb-0">
-                <Timeline.Time className="flex-[0_0_7rem] pr-3 py-1 dark:text-gray-400 text-sm text-gray-500">
+                <Timeline.Content className="contents mt-0 sm:pr-0"><Timeline.Time className="flex-[0_0_7rem] pr-3 py-1 dark:text-gray-400 text-sm text-gray-500">
                   10:00 - 11:00
-                </Timeline.Time>
+                </Timeline.Time></Timeline.Content>
                 <Timeline.Content className="md:border-l border-gray-300 dark:border-gray-600 md:pl-3 pb-6">
                   <Timeline.Title>
                     Laravel Company UI - An Open Framework for Forensic Watermarking
@@ -142,9 +142,9 @@ const EventScheduleSpeakersSponsors: FC = function () {
                 </Timeline.Content>
               </Timeline.Item>
               <Timeline.Item className="md:flex mb-0">
-                <Timeline.Time className="flex-[0_0_7rem] pr-3 py-1 dark:text-gray-400 text-sm text-gray-500">
+                <Timeline.Content className="contents mt-0 sm:pr-0"><Timeline.Time className="flex-[0_0_7rem] pr-3 py-1 dark:text-gray-400 text-sm text-gray-500">
                   11:00 - 11:30
-                </Timeline.Time>
+                </Timeline.Time></Timeline.Content>
                 <Timeline.Content className="md:border-l border-gray-300 dark:border-gray-600 md:pl-3 pb-6">
                   <div className="bg-gray-100 p-3 rounded-lg dark:bg-gray-800">
                     <Timeline.Title>Coffee &amp; networking</Timeline.Title>
@@ -179,9 +179,9 @@ const EventScheduleSpeakersSponsors: FC = function () {
                 </Timeline.Content>
               </Timeline.Item>
               <Timeline.Item className="md:flex mb-0">
-                <Timeline.Time className="flex-[0_0_7rem] pr-3 py-1 dark:text-gray-400 text-sm text-gray-500">
+                <Timeline.Content className="contents mt-0 sm:pr-0"><Timeline.Time className="flex-[0_0_7rem] pr-3 py-1 dark:text-gray-400 text-sm text-gray-500">
                   11:30 - 12:00
-                </Timeline.Time>
+                </Timeline.Time></Timeline.Content>
                 <Timeline.Content className="md:border-l border-gray-300 dark:border-gray-600 md:pl-3 pb-6">
                   <Timeline.Title>
                     Scaling your brand from €0 to multimillion euros
@@ -240,9 +240,9 @@ const EventScheduleSpeakersSponsors: FC = function () {
                 </Timeline.Content>
               </Timeline.Item>
               <Timeline.Item className="md:flex mb-0">
-                <Timeline.Time className="flex-[0_0_7rem] pr-3 py-1 dark:text-gray-400 text-sm text-gray-500">
+                <Timeline.Content className="contents mt-0 sm:pr-0"><Timeline.Time className="flex-[0_0_7rem] pr-3 py-1 dark:text-gray-400 text-sm text-gray-500">
                   12:00 - 13:00
-                </Timeline.Time>
+                </Timeline.Time></Timeline.Content>
                 <Timeline.Content className="md:border-l border-gray-300 dark:border-gray-600 md:pl-3 pb-6">
                   <Timeline.Title>
                     Updates from the Open Source Multimedia community
@@ -278,9 +278,9 @@ const EventScheduleSpeakersSponsors: FC = function () {
             </h3>
             <Timeline className="border-0">
               <Timeline.Item className="md:flex mb-0">
-                <Timeline.Time className="flex-[0_0_7rem] pr-3 py-1 dark:text-gray-400 text-sm text-gray-500">
+                <Timeline.Content className="contents mt-0 sm:pr-0"><Timeline.Time className="flex-[0_0_7rem] pr-3 py-1 dark:text-gray-400 text-sm text-gray-500">
                   13:00 - 14:00
-                </Timeline.Time>
+                </Timeline.Time></Timeline.Content>
                 <Timeline.Content className="md:border-l border-gray-300 dark:border-gray-600 md:pl-3 pb-6">
                   <Timeline.Title>
                     Women in Streaming Media Networking
@@ -310,9 +310,9 @@ const EventScheduleSpeakersSponsors: FC = function () {
                 </Timeline.Content>
               </Timeline.Item>
               <Timeline.Item className="md:flex mb-0">
-                <Timeline.Time className="flex-[0_0_7rem] pr-3 py-1 dark:text-gray-400 text-sm text-gray-500">
+                <Timeline.Content className="contents mt-0 sm:pr-0"><Timeline.Time className="flex-[0_0_7rem] pr-3 py-1 dark:text-gray-400 text-sm text-gray-500">
                   14:00 - 15:00
-                </Timeline.Time>
+                </Timeline.Time></Timeline.Content>
                 <Timeline.Content className="md:border-l border-gray-300 dark:border-gray-600 md:pl-3 pb-6">
                   <Timeline.Title>
                     Exploring the balance between customer acquisition and
@@ -357,9 +357,9 @@ const EventScheduleSpeakersSponsors: FC = function () {
                 </Timeline.Content>
               </Timeline.Item>
               <Timeline.Item className="md:flex mb-0">
-                <Timeline.Time className="flex-[0_0_7rem] pr-3 py-1 dark:text-gray-400 text-sm text-gray-500">
+                <Timeline.Content className="contents mt-0 sm:pr-0"><Timeline.Time className="flex-[0_0_7rem] pr-3 py-1 dark:text-gray-400 text-sm text-gray-500">
                   15:00 - 15:30
-                </Timeline.Time>
+                </Timeline.Time></Timeline.Content>
                 <Timeline.Content className="md:border-l border-gray-300 dark:border-gray-600 md:pl-3 pb-6">
                   <div className="bg-gray-100 p-3 rounded-lg dark:bg-gray-800">
                     <Timeline.Title>Coffee Break</Timeline.Title>
@@ -394,9 +394,9 @@ const EventScheduleSpeakersSponsors: FC = function () {
                 </Timeline.Content>
               </Timeline.Item>
               <Timeline.Item className="md:flex mb-0">
-                <Timeline.Time className="flex-[0_0_7rem] pr-3 py-1 dark:text-gray-400 text-sm text-gray-500">
+                <Timeline.Content className="contents mt-0 sm:pr-0"><Timeline.Time className="flex-[0_0_7rem] pr-3 py-1 dark:text-gray-400 text-sm text-gray-500">
                   15:30 - 16:00
-                </Timeline.Time>
+                </Timeline.Time></Timeline.Content>
                 <Timeline.Content className="md:border-l border-gray-300 dark:border-gray-600 md:pl-3 pb-6">
                   <Timeline.Title>
                     Laravel Company UI - An Open Framework for Forensic Watermarking
@@ -440,9 +440,9 @@ const EventScheduleSpeakersSponsors: FC = function () {
                 </Timeline.Content>
               </Timeline.Item>
               <Timeline.Item className="md:flex mb-0">
-                <Timeline.Time className="flex-[0_0_7rem] pr-3 py-1 dark:text-gray-400 text-sm text-gray-500">
+                <Timeline.Content className="contents mt-0 sm:pr-0"><Timeline.Time className="flex-[0_0_7rem] pr-3 py-1 dark:text-gray-400 text-sm text-gray-500">
                   16:00 - 17:00
-                </Timeline.Time>
+                </Timeline.Time></Timeline.Content>
                 <Timeline.Content className="md:border-l border-gray-300 dark:border-gray-600 md:pl-3 pb-6">
                   <Timeline.Title>
                     Scaling your brand from €0 to multimillion euros
@@ -501,9 +501,9 @@ const EventScheduleSpeakersSponsors: FC = function () {
                 </Timeline.Content>
               </Timeline.Item>
               <Timeline.Item className="md:flex mb-0">
-                <Timeline.Time className="flex-[0_0_7rem] pr-3 py-1 dark:text-gray-400 text-sm text-gray-500">
+                <Timeline.Content className="contents mt-0 sm:pr-0"><Timeline.Time className="flex-[0_0_7rem] pr-3 py-1 dark:text-gray-400 text-sm text-gray-500">
                   17:00 - 19:00
-                </Timeline.Time>
+                </Timeline.Time></Timeline.Content>
                 <Timeline.Content className="md:border-l border-gray-300 dark:border-gray-600 md:pl-3 pb-6">
                   <div className="bg-gray-100 p-3 rounded-lg dark:bg-gray-800">
                     <Timeline.Title>Drinks &amp; networking</Timeline.Title>

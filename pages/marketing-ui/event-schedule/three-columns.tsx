@@ -35,7 +35,9 @@ const EventScheduleTimelineThreeColumns: FC = function () {
               Wednesday 27th
             </h3>
             <Timeline className="border-0">
-              <Timeline.Item className="space-y-3">
+              <Timeline.Item>
+
+                  <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                 <Timeline.Time>
                   <Badge className="w-fit">
                     <svg
@@ -71,8 +73,13 @@ const EventScheduleTimelineThreeColumns: FC = function () {
                     </div>
                   </Avatar>
                 </Timeline.Body>
-              </Timeline.Item>
-              <Timeline.Item className="space-y-3">
+              
+                  </Timeline.Content>
+
+                </Timeline.Item>
+              <Timeline.Item>
+
+                  <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                 <Timeline.Time>
                   <Badge className="w-fit">
                     <svg
@@ -110,8 +117,13 @@ const EventScheduleTimelineThreeColumns: FC = function () {
                     </div>
                   </Avatar>
                 </Timeline.Body>
-              </Timeline.Item>
-              <Timeline.Item className="space-y-3">
+              
+                  </Timeline.Content>
+
+                </Timeline.Item>
+              <Timeline.Item>
+
+                  <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                 <Timeline.Time>
                   <Badge className="w-fit">
                     <svg
@@ -149,8 +161,13 @@ const EventScheduleTimelineThreeColumns: FC = function () {
                     </div>
                   </Avatar>
                 </Timeline.Body>
-              </Timeline.Item>
+              
+                  </Timeline.Content>
+
+                </Timeline.Item>
               <Timeline.Item className="space-y-3 p-3 bg-gray-100 rounded-lg dark:bg-gray-800">
+
+                  <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                 <Timeline.Time>
                   <Badge className="w-fit">
                     <svg
@@ -207,8 +224,13 @@ const EventScheduleTimelineThreeColumns: FC = function () {
                     />
                   </div>
                 </Timeline.Body>
-              </Timeline.Item>
-              <Timeline.Item className="space-y-3">
+              
+                  </Timeline.Content>
+
+                </Timeline.Item>
+              <Timeline.Item>
+
+                  <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                 <Timeline.Time>
                   <Badge className="w-fit">
                     <svg
@@ -246,8 +268,13 @@ const EventScheduleTimelineThreeColumns: FC = function () {
                     </div>
                   </Avatar>
                 </Timeline.Body>
-              </Timeline.Item>
-              <Timeline.Item className="space-y-3">
+              
+                  </Timeline.Content>
+
+                </Timeline.Item>
+              <Timeline.Item>
+
+                  <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                 <Timeline.Time>
                   <Badge className="w-fit">
                     <svg
@@ -285,8 +312,13 @@ const EventScheduleTimelineThreeColumns: FC = function () {
                     </div>
                   </Avatar>
                 </Timeline.Body>
-              </Timeline.Item>
-              <Timeline.Item className="space-y-3">
+              
+                  </Timeline.Content>
+
+                </Timeline.Item>
+              <Timeline.Item>
+
+                  <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                 <Timeline.Time>
                   <Badge className="w-fit">
                     <svg
@@ -356,7 +388,10 @@ const EventScheduleTimelineThreeColumns: FC = function () {
                     </div>
                   </Avatar>
                 </Timeline.Body>
-              </Timeline.Item>
+              
+                  </Timeline.Content>
+
+                </Timeline.Item>
             </Timeline>
           </div>
           <div className="px-8 space-y-12 border-l border-r border-gray-200 dark:border-gray-700">
@@ -364,7 +399,9 @@ const EventScheduleTimelineThreeColumns: FC = function () {
               Thursday 28th
             </h3>
             <Timeline className="border-0">
-              <Timeline.Item className="space-y-3">
+              <Timeline.Item>
+
+                  <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                 <Timeline.Time>
                   <Badge className="w-fit">
                     <svg
@@ -402,8 +439,13 @@ const EventScheduleTimelineThreeColumns: FC = function () {
                     </div>
                   </Avatar>
                 </Timeline.Body>
-              </Timeline.Item>
-              <Timeline.Item className="space-y-3">
+              
+                  </Timeline.Content>
+
+                </Timeline.Item>
+              <Timeline.Item>
+
+                  <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                 <Timeline.Time>
                   <Badge className="w-fit">
                     <svg
@@ -442,8 +484,13 @@ const EventScheduleTimelineThreeColumns: FC = function () {
                     </div>
                   </Avatar>
                 </Timeline.Body>
-              </Timeline.Item>
+              
+                  </Timeline.Content>
+
+                </Timeline.Item>
               <Timeline.Item className="space-y-3 bg-gray-100 p-3 rounded-lg dark:bg-gray-800">
+
+                  <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                 <Timeline.Time>
                   <Badge className="w-fit">
                     <svg
@@ -500,8 +547,13 @@ const EventScheduleTimelineThreeColumns: FC = function () {
                     />
                   </div>
                 </Timeline.Body>
-              </Timeline.Item>
-              <Timeline.Item className="space-y-3">
+              
+                  </Timeline.Content>
+
+                </Timeline.Item>
+              <Timeline.Item>
+
+                  <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                 <Timeline.Time>
                   <Badge className="w-fit">
                     <svg
@@ -553,8 +605,13 @@ const EventScheduleTimelineThreeColumns: FC = function () {
                     </div>
                   </Avatar>
                 </Timeline.Body>
-              </Timeline.Item>
-              <Timeline.Item className="space-y-3">
+              
+                  </Timeline.Content>
+
+                </Timeline.Item>
+              <Timeline.Item>
+
+                  <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                 <Timeline.Time>
                   <Badge className="w-fit">
                     <svg
@@ -606,8 +663,13 @@ const EventScheduleTimelineThreeColumns: FC = function () {
                     </div>
                   </Avatar>
                 </Timeline.Body>
-              </Timeline.Item>
-              <Timeline.Item className="space-y-3">
+              
+                  </Timeline.Content>
+
+                </Timeline.Item>
+              <Timeline.Item>
+
+                  <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                 <Timeline.Time>
                   <Badge className="w-fit">
                     <svg
@@ -660,7 +722,10 @@ const EventScheduleTimelineThreeColumns: FC = function () {
                     </div>
                   </Avatar>
                 </Timeline.Body>
-              </Timeline.Item>
+              
+                  </Timeline.Content>
+
+                </Timeline.Item>
             </Timeline>
           </div>
           <div className="px-8 space-y-12">
@@ -668,7 +733,9 @@ const EventScheduleTimelineThreeColumns: FC = function () {
               Friday 29th
             </h3>
             <Timeline className="border-0">
-              <Timeline.Item className="space-y-3">
+              <Timeline.Item>
+
+                  <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                 <Timeline.Time>
                   <Badge className="w-fit">
                     <svg
@@ -704,8 +771,13 @@ const EventScheduleTimelineThreeColumns: FC = function () {
                     </div>
                   </Avatar>
                 </Timeline.Body>
-              </Timeline.Item>
-              <Timeline.Item className="space-y-3">
+              
+                  </Timeline.Content>
+
+                </Timeline.Item>
+              <Timeline.Item>
+
+                  <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                 <Timeline.Time>
                   <Badge className="w-fit">
                     <svg
@@ -743,8 +815,13 @@ const EventScheduleTimelineThreeColumns: FC = function () {
                     </div>
                   </Avatar>
                 </Timeline.Body>
-              </Timeline.Item>
-              <Timeline.Item className="space-y-3">
+              
+                  </Timeline.Content>
+
+                </Timeline.Item>
+              <Timeline.Item>
+
+                  <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                 <Timeline.Time>
                   <Badge className="w-fit">
                     <svg
@@ -782,8 +859,13 @@ const EventScheduleTimelineThreeColumns: FC = function () {
                     </div>
                   </Avatar>
                 </Timeline.Body>
-              </Timeline.Item>
+              
+                  </Timeline.Content>
+
+                </Timeline.Item>
               <Timeline.Item className="space-y-3 bg-gray-100 p-3 rounded-lg dark:bg-gray-800">
+
+                  <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                 <Timeline.Time>
                   <Badge className="w-fit">
                     <svg
@@ -840,8 +922,13 @@ const EventScheduleTimelineThreeColumns: FC = function () {
                     />
                   </div>
                 </Timeline.Body>
-              </Timeline.Item>
-              <Timeline.Item className="space-y-3">
+              
+                  </Timeline.Content>
+
+                </Timeline.Item>
+              <Timeline.Item>
+
+                  <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                 <Timeline.Time>
                   <Badge className="w-fit">
                     <svg
@@ -879,8 +966,13 @@ const EventScheduleTimelineThreeColumns: FC = function () {
                     </div>
                   </Avatar>
                 </Timeline.Body>
-              </Timeline.Item>
-              <Timeline.Item className="space-y-3">
+              
+                  </Timeline.Content>
+
+                </Timeline.Item>
+              <Timeline.Item>
+
+                  <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                 <Timeline.Time>
                   <Badge className="w-fit">
                     <svg
@@ -946,8 +1038,13 @@ const EventScheduleTimelineThreeColumns: FC = function () {
                     </div>
                   </Avatar>
                 </Timeline.Body>
-              </Timeline.Item>
+              
+                  </Timeline.Content>
+
+                </Timeline.Item>
               <Timeline.Item className="space-y-3 bg-gray-100 rounded-lg p-3 dark:bg-gray-800">
+
+                  <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                 <Timeline.Time>
                   <Badge className="w-fit">
                     <svg
@@ -1004,7 +1101,10 @@ const EventScheduleTimelineThreeColumns: FC = function () {
                     />
                   </div>
                 </Timeline.Body>
-              </Timeline.Item>
+              
+                  </Timeline.Content>
+
+                </Timeline.Item>
             </Timeline>
           </div>
         </div>

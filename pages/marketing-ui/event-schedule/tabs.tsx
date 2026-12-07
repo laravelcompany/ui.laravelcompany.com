@@ -36,7 +36,9 @@ const EventScheduleTabs: FC = function () {
             <Tabs.Item active title="Day 1: Wednesday, Oct 12th">
               <Timeline className="border-0">
                 <div className="grid max-w-5xl grid-cols-1 p-5 mx-auto border border-gray-100 rounded-lg bg-gray-50 sm:grid-cols-2 dark:bg-gray-800 dark:border-gray-700">
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:border-r md:border-b border-gray-200 dark:border-gray-700 py-5">
+                  <Timeline.Item className="ml-0 mb-0 md:border-r md:border-b border-gray-200 dark:border-gray-700 py-5">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -75,8 +77,13 @@ const EventScheduleTabs: FC = function () {
                         </p>
                       </div>
                     </div>
-                  </Timeline.Item>
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:pl-5 md:border-b border-gray-200 dark:border-gray-700 py-5">
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
+                  <Timeline.Item className="ml-0 mb-0 md:pl-5 md:border-b border-gray-200 dark:border-gray-700 py-5">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -115,8 +122,13 @@ const EventScheduleTabs: FC = function () {
                         </p>
                       </div>
                     </div>
-                  </Timeline.Item>
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:border-r md:border-b border-gray-200 dark:border-gray-700 py-5">
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
+                  <Timeline.Item className="ml-0 mb-0 md:border-r md:border-b border-gray-200 dark:border-gray-700 py-5">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -155,8 +167,13 @@ const EventScheduleTabs: FC = function () {
                         </p>
                       </div>
                     </div>
-                  </Timeline.Item>
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:pl-5 md:border-b border-gray-200 dark:border-gray-700 py-5">
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
+                  <Timeline.Item className="ml-0 mb-0 md:pl-5 md:border-b border-gray-200 dark:border-gray-700 py-5">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -196,8 +213,13 @@ const EventScheduleTabs: FC = function () {
                         </p>
                       </div>
                     </div>
-                  </Timeline.Item>
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:border-r md:border-b border-gray-200 dark:border-gray-700 py-5">
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
+                  <Timeline.Item className="ml-0 mb-0 md:border-r md:border-b border-gray-200 dark:border-gray-700 py-5">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -258,8 +280,13 @@ const EventScheduleTabs: FC = function () {
                         />
                       </div>
                     </div>
-                  </Timeline.Item>
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:pl-5 md:border-b border-gray-200 dark:border-gray-700 py-5">
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
+                  <Timeline.Item className="ml-0 mb-0 md:pl-5 md:border-b border-gray-200 dark:border-gray-700 py-5">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -313,8 +340,13 @@ const EventScheduleTabs: FC = function () {
                         </p>
                       </div>
                     </div>
-                  </Timeline.Item>
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:border-r md:border-b border-gray-200 dark:border-gray-700 py-5">
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
+                  <Timeline.Item className="ml-0 mb-0 md:border-r md:border-b border-gray-200 dark:border-gray-700 py-5">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -353,8 +385,13 @@ const EventScheduleTabs: FC = function () {
                         </p>
                       </div>
                     </div>
-                  </Timeline.Item>
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:pl-5 md:border-b border-gray-200 dark:border-gray-700 py-5">
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
+                  <Timeline.Item className="ml-0 mb-0 md:pl-5 md:border-b border-gray-200 dark:border-gray-700 py-5">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -409,8 +446,13 @@ const EventScheduleTabs: FC = function () {
                         </p>
                       </div>
                     </div>
-                  </Timeline.Item>
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:border-r py-5 border-gray-200 dark:border-gray-700">
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
+                  <Timeline.Item className="ml-0 mb-0 md:border-r py-5 border-gray-200 dark:border-gray-700">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -479,8 +521,13 @@ const EventScheduleTabs: FC = function () {
                         </p>
                       </div>
                     </div>
-                  </Timeline.Item>
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:pl-5 py-5">
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
+                  <Timeline.Item className="ml-0 mb-0 md:pl-5 py-5">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -541,14 +588,19 @@ const EventScheduleTabs: FC = function () {
                         />
                       </div>
                     </div>
-                  </Timeline.Item>
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
                 </div>
               </Timeline>
             </Tabs.Item>
             <Tabs.Item title="Day 2: Thursday, Oct 13th">
               <Timeline className="border-0">
                 <div className="grid max-w-5xl grid-cols-1 p-5 mx-auto border border-gray-100 rounded-lg bg-gray-50 sm:grid-cols-2 dark:bg-gray-800 dark:border-gray-700">
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:border-r md:border-b border-gray-200 dark:border-gray-700 py-5">
+                  <Timeline.Item className="ml-0 mb-0 md:border-r md:border-b border-gray-200 dark:border-gray-700 py-5">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -609,8 +661,13 @@ const EventScheduleTabs: FC = function () {
                         />
                       </div>
                     </div>
-                  </Timeline.Item>
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:pl-5 md:border-b border-gray-200 dark:border-gray-700 py-5">
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
+                  <Timeline.Item className="ml-0 mb-0 md:pl-5 md:border-b border-gray-200 dark:border-gray-700 py-5">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -649,8 +706,13 @@ const EventScheduleTabs: FC = function () {
                         </p>
                       </div>
                     </div>
-                  </Timeline.Item>
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:border-r md:border-b border-gray-200 dark:border-gray-700 py-5">
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
+                  <Timeline.Item className="ml-0 mb-0 md:border-r md:border-b border-gray-200 dark:border-gray-700 py-5">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -704,8 +766,13 @@ const EventScheduleTabs: FC = function () {
                         </p>
                       </div>
                     </div>
-                  </Timeline.Item>
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:pl-5 md:border-b border-gray-200 dark:border-gray-700 py-5">
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
+                  <Timeline.Item className="ml-0 mb-0 md:pl-5 md:border-b border-gray-200 dark:border-gray-700 py-5">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -745,8 +812,13 @@ const EventScheduleTabs: FC = function () {
                         </p>
                       </div>
                     </div>
-                  </Timeline.Item>
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:border-r md:border-b border-gray-200 dark:border-gray-700 py-5">
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
+                  <Timeline.Item className="ml-0 mb-0 md:border-r md:border-b border-gray-200 dark:border-gray-700 py-5">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -807,8 +879,13 @@ const EventScheduleTabs: FC = function () {
                         />
                       </div>
                     </div>
-                  </Timeline.Item>
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:pl-5 md:border-b border-gray-200 dark:border-gray-700 py-5">
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
+                  <Timeline.Item className="ml-0 mb-0 md:pl-5 md:border-b border-gray-200 dark:border-gray-700 py-5">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -863,8 +940,13 @@ const EventScheduleTabs: FC = function () {
                         </p>
                       </div>
                     </div>
-                  </Timeline.Item>
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:border-r md:border-b border-gray-200 dark:border-gray-700 py-5">
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
+                  <Timeline.Item className="ml-0 mb-0 md:border-r md:border-b border-gray-200 dark:border-gray-700 py-5">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -903,8 +985,13 @@ const EventScheduleTabs: FC = function () {
                         </p>
                       </div>
                     </div>
-                  </Timeline.Item>
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:pl-5 md:border-b border-gray-200 dark:border-gray-700 py-5">
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
+                  <Timeline.Item className="ml-0 mb-0 md:pl-5 md:border-b border-gray-200 dark:border-gray-700 py-5">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -943,8 +1030,13 @@ const EventScheduleTabs: FC = function () {
                         </p>
                       </div>
                     </div>
-                  </Timeline.Item>
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:border-r py-5">
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
+                  <Timeline.Item className="ml-0 mb-0 md:border-r py-5">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -1013,8 +1105,13 @@ const EventScheduleTabs: FC = function () {
                         </p>
                       </div>
                     </div>
-                  </Timeline.Item>
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:pl-5 py-5">
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
+                  <Timeline.Item className="ml-0 mb-0 md:pl-5 py-5">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -1055,14 +1152,19 @@ const EventScheduleTabs: FC = function () {
                         </p>
                       </div>
                     </div>
-                  </Timeline.Item>
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
                 </div>
               </Timeline>
             </Tabs.Item>
             <Tabs.Item title="Day 3: Friday, Oct 14th">
               <Timeline className="border-0">
                 <div className="grid max-w-5xl grid-cols-1 p-5 mx-auto border border-gray-100 rounded-lg bg-gray-50 sm:grid-cols-2 dark:bg-gray-800 dark:border-gray-700">
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:border-r md:border-b border-gray-200 dark:border-gray-700 py-5">
+                  <Timeline.Item className="ml-0 mb-0 md:border-r md:border-b border-gray-200 dark:border-gray-700 py-5">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -1103,8 +1205,13 @@ const EventScheduleTabs: FC = function () {
                         </p>
                       </div>
                     </div>
-                  </Timeline.Item>
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:pl-5 md:border-b border-gray-200 dark:border-gray-700 py-5">
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
+                  <Timeline.Item className="ml-0 mb-0 md:pl-5 md:border-b border-gray-200 dark:border-gray-700 py-5">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -1143,8 +1250,13 @@ const EventScheduleTabs: FC = function () {
                         </p>
                       </div>
                     </div>
-                  </Timeline.Item>
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:border-r md:border-b border-gray-200 dark:border-gray-700 py-5">
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
+                  <Timeline.Item className="ml-0 mb-0 md:border-r md:border-b border-gray-200 dark:border-gray-700 py-5">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -1183,8 +1295,13 @@ const EventScheduleTabs: FC = function () {
                         </p>
                       </div>
                     </div>
-                  </Timeline.Item>
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:pl-5 md:border-b border-gray-200 dark:border-gray-700 py-5">
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
+                  <Timeline.Item className="ml-0 mb-0 md:pl-5 md:border-b border-gray-200 dark:border-gray-700 py-5">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -1224,8 +1341,13 @@ const EventScheduleTabs: FC = function () {
                         </p>
                       </div>
                     </div>
-                  </Timeline.Item>
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:border-r md:border-b border-gray-200 dark:border-gray-700 py-5">
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
+                  <Timeline.Item className="ml-0 mb-0 md:border-r md:border-b border-gray-200 dark:border-gray-700 py-5">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -1279,8 +1401,13 @@ const EventScheduleTabs: FC = function () {
                         </p>
                       </div>
                     </div>
-                  </Timeline.Item>
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:pl-5 md:border-b border-gray-200 dark:border-gray-700 py-5">
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
+                  <Timeline.Item className="ml-0 mb-0 md:pl-5 md:border-b border-gray-200 dark:border-gray-700 py-5">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -1341,8 +1468,13 @@ const EventScheduleTabs: FC = function () {
                         />
                       </div>
                     </div>
-                  </Timeline.Item>
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:border-r md:border-b border-gray-200 dark:border-gray-700 py-5">
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
+                  <Timeline.Item className="ml-0 mb-0 md:border-r md:border-b border-gray-200 dark:border-gray-700 py-5">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -1381,8 +1513,13 @@ const EventScheduleTabs: FC = function () {
                         </p>
                       </div>
                     </div>
-                  </Timeline.Item>
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:pl-5 md:border-b border-gray-200 dark:border-gray-700 py-5">
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
+                  <Timeline.Item className="ml-0 mb-0 md:pl-5 md:border-b border-gray-200 dark:border-gray-700 py-5">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -1437,8 +1574,13 @@ const EventScheduleTabs: FC = function () {
                         </p>
                       </div>
                     </div>
-                  </Timeline.Item>
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:border-r py-5">
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
+                  <Timeline.Item className="ml-0 mb-0 md:border-r py-5">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -1507,8 +1649,13 @@ const EventScheduleTabs: FC = function () {
                         </p>
                       </div>
                     </div>
-                  </Timeline.Item>
-                  <Timeline.Item className="ml-0 space-y-3 mb-0 md:pl-5 py-5">
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
+                  <Timeline.Item className="ml-0 mb-0 md:pl-5 py-5">
+
+                      <Timeline.Content className="mt-0 space-y-3 sm:pr-0">
                     <Timeline.Time>
                       <Badge className="w-fit">
                         <svg
@@ -1569,7 +1716,10 @@ const EventScheduleTabs: FC = function () {
                         />
                       </div>
                     </div>
-                  </Timeline.Item>
+                  
+                      </Timeline.Content>
+
+                    </Timeline.Item>
                 </div>
               </Timeline>
             </Tabs.Item>
